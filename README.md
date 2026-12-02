@@ -7,18 +7,6 @@ Each topic in the notebook follows a consistent **4-step instructional pattern**
 3. **Sample Program:** A self-contained mini-program demonstrating practical logic.
 4. **Real-World Application:** Domain-grounded examples spanning telemetry analysis, cybersecurity/GNSS signal monitoring, and predictive modeling.
 
----
-
-## Repository Structure
-
-```text
-numpy-pandas-sklearn-handbook/
-├── NumPy_Pandas_ScikitLearn_Detailed_Handbook.ipynb   # Main executable notebook (69 verified cells)
-└── README.md                                          # Project documentation
-```
-
----
-
 ## Notebook Contents
 
 ### Part 1: NumPy (Numerical & Scientific Computing)
